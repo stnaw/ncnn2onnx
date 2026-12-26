@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.onnx
+*.onnx.data
+*.param
+*.bin
